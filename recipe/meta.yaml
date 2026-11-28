@@ -1,4 +1,4 @@
-{% set version = "0.5.2" %}
+{% set version = "0.7.0" %}
 {% set posix = 'm2-' if win else '' %}
 
 package:
@@ -9,13 +9,13 @@ source:
   url:
     - {{ cran_mirror }}/src/contrib/hillR_{{ version }}.tar.gz
     - {{ cran_mirror }}/src/contrib/Archive/hillR/hillR_{{ version }}.tar.gz
-  sha256: ec15c4eec265812b8d91ca93694d9ba06e7f4c3836be26351a7709bb72f4843d
+  sha256: d33aa4ead49068af2b0008fcfbdc66ca48dceb952f5d8ce81123345571634a51
 
 build:
   # skipping windows build due to no windows build for r-geiger dependency
   # Checking windows to see if it passes. Uncomment the line if it fails.
   # skip: true  # [win]
-  number: 2
+  number: 0
   rpaths:
     - lib/R/lib/
     - lib/
